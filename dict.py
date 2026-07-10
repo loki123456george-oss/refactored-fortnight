@@ -1,0 +1,10 @@
+Staff={
+    "name":"Kinuthia",
+    "residence":"Nairobi",
+    "age":21,
+}
+print(Staff)
+Staff["age"]=20
+Staff.update({"gender":"Male"})
+Staff.pop("residence")
+print(Staff)
